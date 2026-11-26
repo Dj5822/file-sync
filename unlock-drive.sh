@@ -1,0 +1,1 @@
+sudo "$(which wdpass)" --unlock --mount
