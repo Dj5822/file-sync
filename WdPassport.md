@@ -46,3 +46,10 @@ sudo "$(which wdpass)" --status
 # Unlock and mount
 sudo "$(which wdpass)" --unlock --mount
 ```
+
+## Sync files to the drive
+
+Example involving syncing all the music:
+```bash
+rsync -avh --delete --info=progress2 ~/Music/ /run/media/dylan/dylan_external_1/Music/
+```
